@@ -15,7 +15,7 @@ sebelum menggunakan class ini install terlebih dahulu:
 3. install beberapa modul berikut: pandas, numpy, matplotlib, gsw, brewer2mpl, mpl_toolkits, scipy
 4. Download repo ini, kemudian jalankan test.py (anda dapat menggunakan spyder)
 
-  # buka_csv(filenya, grid_kedalaman, jumlah_stasiun)
+  # buka_csv(filenya, grid_kedalaman)
  
      filenya: masukan alamat file CSV anda
      grid_kedalaman : jumlah data dari kedalaman
